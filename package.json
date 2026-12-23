@@ -1,0 +1,12 @@
+{
+  "name": "anchor-point-realty",
+  "private": true,
+  "description": "Static website for Anchor Point Realty LLC, Foley, Alabama.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "check:forms": "node scripts/verify-forms.mjs"
+  }
+}
